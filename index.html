@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Music Player with Background Image</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="player-container">
+    <div class="player">
+      <div class="cover">
+        <img src="../assests/music.jpg" alt="Album Cover" id="cover" />
+      </div>
+      <h2 id="title">Song Title</h2>
+      <h3 id="artist">Artist Name</h3>
+
+      <audio id="audio"></audio>
+
+      <div class="controls">
+        <button id="prev">⏮</button>
+        <button id="play">▶</button>
+        <button id="next">⏭</button>
+      </div>
+
+      <div class="progress-container" id="progress-container">
+        <div class="progress" id="progress"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
+

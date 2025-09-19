@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: url('../assests/music.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.player-container {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  color: #fff;
+  width: 300px;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.cover img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+.controls button {
+  font-size: 24px;
+  padding: 10px;
+  margin: 0 10px;
+  background-color: white;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.progress-container {
+  background: #ddd;
+  height: 8px;
+  width: 100%;
+  border-radius: 5px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+.progress {
+  background: #2196F3;
+  height: 100%;
+  width: 0%;
+  border-radius: 5px;
+}
